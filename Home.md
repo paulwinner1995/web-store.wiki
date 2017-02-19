@@ -1,5 +1,5 @@
 # Web Store wiki
 
-- [Api]()
+- [Rest API]()
     
 
